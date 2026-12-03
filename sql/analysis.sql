@@ -47,13 +47,13 @@ INSERT INTO excluded_categories VALUES
 -- ---------------------------------------------------------------------
 SET GLOBAL local_infile = 1;
 
-LOAD DATA LOCAL INFILE '/Users/auroraprela/Downloads/vendor-spend-analysis/output/payments_clean.csv'
+LOAD DATA LOCAL INFILE '/path/to/vendor-spend-analysis/output/payments_clean.csv'
 INTO TABLE payments
 FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
 LINES TERMINATED BY '\n'
 IGNORE 1 LINES;
 
-LOAD DATA LOCAL INFILE '/Users/auroraprela/Downloads/vendor-spend-analysis/output/vendor_categories.csv'
+LOAD DATA LOCAL INFILE '/path/to/vendor-spend-analysis/output/vendor_categories.csv'
 INTO TABLE vendor_categories
 FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
 LINES TERMINATED BY '\n'
